@@ -270,5 +270,3 @@ Nenhuma dependência de front-end externa. O projeto usa HTML, CSS e JavaScript 
 ---
 
 *Que seus dados sejam estruturados e seus algoritmos eficientes!* 🏋️📊⚡
-#   S i s t e m a - d e - G e r e n c i a m e n t o - - - J h o n n y S y s t e m  
- 
