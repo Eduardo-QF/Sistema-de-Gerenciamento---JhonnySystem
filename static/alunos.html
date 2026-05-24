@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JhonnySystem — Alunos</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1><span class="logo-accent">Jhonny</span>System</h1>
+        <nav class="nav-links">
+            <a href="/index.html">Início</a>
+            <a href="/alunos.html" class="active">Alunos</a>
+            <a href="/fila.html">Fila</a>
+            <a href="/historico.html">Histórico</a>
+            <a href="/dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <h2>Gestão de Alunos</h2>
+
+        <!-- Formulário de cadastro -->
+        <div class="card">
+            <h2>Cadastrar Novo Aluno</h2>
+            <form id="form-aluno" style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+                <div class="form-group">
+                    <label for="aluno-nome">Nome</label>
+                    <input type="text" id="aluno-nome" placeholder="Nome completo" required>
+                </div>
+                <div class="form-group">
+                    <label for="aluno-rgm">RGM</label>
+                    <input type="text" id="aluno-rgm" placeholder="Ex: 2025001" maxlength="8" required>
+                    <small style="color:var(--text-muted);">Máximo 8 caracteres, sem espaços</small>
+                </div>
+                <div class="form-group">
+                    <label for="aluno-plano">Plano</label>
+                    <select id="aluno-plano">
+                        <option value="">Carregando planos...</option>
+                    </select>
+                    <small style="color:var(--text-muted);">Planos: Básico · Intermediário · Avançado</small>
+                </div>
+                <div class="form-group">
+                    <label for="aluno-status">Status Pagamento</label>
+                    <select id="aluno-status">
+                        <option value="em_dia">Em dia</option>
+                        <option value="pendente">Pendente</option>
+                        <option value="inadimplente">Inadimplente</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="aluno-data">Data de Matrícula</label>
+                    <input type="date" id="aluno-data" max="">
+                    <small style="color:var(--text-muted);">Não é permitido cadastrar datas futuras</small>
+                </div>
+                <div class="form-group" style="display:flex;align-items:flex-end;">
+                    <button type="submit" class="btn btn-primary" style="width:100%;">Cadastrar Aluno</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Busca e ordenação -->
+        <div class="card">
+            <h2>Buscar e Ordenar</h2>
+            <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;">
+                <input type="text" id="busca-aluno" placeholder="Nome ou RGM..." style="flex:1;min-width:180px;">
+                <button id="btn-buscar" class="btn btn-outline">Buscar</button>
+                <select id="criterio-ordenacao" style="width:auto;">
+                    <option value="nome">Por Nome</option>
+                    <option value="rgm">Por RGM</option>
+                    <option value="debito">Por Débito</option>
+                </select>
+                <button id="btn-ordenar-bubble" class="btn btn-outline">Bubble Sort</button>
+                <button id="btn-ordenar-merge" class="btn btn-accent">Merge Sort</button>
+            </div>
+        </div>
+
+        <!-- Tabela -->
+        <div class="card">
+            <h2>Alunos Cadastrados</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nome</th>
+                        <th>RGM</th>
+                        <th>Plano</th>
+                        <th>Status</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="alunos-tbody">
+                    <tr><td colspan="6" style="text-align:center;color:var(--text-muted);padding:2rem;">Carregando...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        JhonnySystem © 2026 — Estruturas de Dados I — Braz Cubas
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

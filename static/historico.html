@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JhonnySystem — Histórico</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1><span class="logo-accent">Jhonny</span>System</h1>
+        <nav class="nav-links">
+            <a href="/index.html">Início</a>
+            <a href="/alunos.html">Alunos</a>
+            <a href="/fila.html">Fila</a>
+            <a href="/historico.html" class="active">Histórico</a>
+            <a href="/dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <h2>Histórico de Ações</h2>
+
+        <div style="display:flex;gap:1rem;margin-bottom:1.25rem;flex-wrap:wrap;">
+            <button id="btn-desfazer" class="btn btn-danger">↩ Desfazer Última Ação</button>
+            <button id="btn-ver-topo" class="btn btn-outline">👁 Ver Topo</button>
+        </div>
+
+        <div class="card">
+            <h2>Últimas Ações</h2>
+            <ul id="historico-lista">
+                <li style="color:var(--text-muted);text-align:center;padding:1rem;">Carregando...</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        JhonnySystem © 2026 — Estruturas de Dados I — Braz Cubas
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

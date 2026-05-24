@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JhonnySystem — Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="app-header">
+        <h1><span class="logo-accent">Jhonny</span>System</h1>
+        <nav class="nav-links">
+            <a href="/index.html">Início</a>
+            <a href="/alunos.html">Alunos</a>
+            <a href="/fila.html">Fila</a>
+            <a href="/historico.html">Histórico</a>
+            <a href="/dashboard.html" class="active">Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <h2>Dashboard de Telemetria</h2>
+        <p style="color:var(--text-secondary);margin-bottom:1.5rem;font-size:0.85rem;">
+            ⟳ Atualiza automaticamente a cada 5 segundos
+        </p>
+
+        <div class="card-grid">
+            <div class="card metrica-card">
+                <h2>Fila Atual</h2>
+                <div class="metrica-valor" id="metrica-fila-tamanho">—</div>
+                <div class="metrica-label">Tamanho atual</div>
+            </div>
+            <div class="card metrica-card">
+                <h2>Espera Média</h2>
+                <div class="metrica-valor" id="metrica-espera">—</div>
+                <div class="metrica-label">Segundos</div>
+            </div>
+            <div class="card metrica-card">
+                <h2>Bubble Sort</h2>
+                <div class="metrica-valor" id="metrica-bubble">—</div>
+                <div class="metrica-label">Último tempo (ms)</div>
+            </div>
+            <div class="card metrica-card">
+                <h2>Merge Sort</h2>
+                <div class="metrica-valor" id="metrica-merge">—</div>
+                <div class="metrica-label">Último tempo (ms)</div>
+            </div>
+            <div class="card metrica-card">
+                <h2>Pilha</h2>
+                <div class="metrica-valor" id="metrica-profundidade">—</div>
+                <div class="metrica-label">Profundidade atual</div>
+            </div>
+        </div>
+
+        <div class="card" style="margin-top:1.25rem;">
+            <h2>Alertas do Sistema</h2>
+            <div id="alertas" style="color:var(--text-muted);">Carregando...</div>
+        </div>
+
+        <!-- Módulo de distribuição por plano -->
+        <div class="card" style="margin-top:1.25rem;">
+            <h2>Alunos por Plano</h2>
+            <p style="color:var(--text-secondary);font-size:0.82rem;margin-bottom:1.25rem;">
+                Distribuição de alunos cadastrados por tipo de plano
+            </p>
+            <div id="planos-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;">
+                <div style="color:var(--text-muted);text-align:center;padding:2rem;grid-column:1/-1;">Carregando...</div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="app-footer">
+        JhonnySystem © 2026 — Estruturas de Dados I — Braz Cubas
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>
